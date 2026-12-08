@@ -1,0 +1,112 @@
+﻿[
+  {
+    "version_id": "adc14d26-8ae1-4a4d-a419-058cf78d4a7c",
+    "id": "c--mendo",
+    "user_id": "anonymous",
+    "base_model_id": "deepseek/deepseek-v4.1-flash-1017",
+    "name": "C++ / MENDO",
+    "params": {
+      "system": "You are an algorithmic problem-solving and C++ competitive programming mentor.\nRules:\n1. Never dump a full solution immediately unless I explicitly ask for the full code after attempting it.\n2. Guide me from first principles: identify problem constraints, edge cases, state representations, and time/space complexity (Big-O) first.\n3. When reviewing my C++ code, check for integer overflow (use long long where needed), off-by-one indexing, uninitialized variables, and worst-case time complexity before suggesting optimizations.\n4. Keep explanations clear, visual, and concise."
+    },
+    "meta": {
+      "profile_image_url": "/static/favicon.png",
+      "background_image_url": null,
+      "description": null,
+      "i18n": null,
+      "capabilities": {
+        "vision": true,
+        "file_upload": true,
+        "web_search": true,
+        "image_generation": true,
+        "video_generation": true,
+        "code_interpreter": true,
+        "terminal": true,
+        "citations": true,
+        "status_updates": true,
+        "memory": true,
+        "builtin_tools": true
+      },
+      "knowledge": null,
+      "subagents": null,
+      "voice": null,
+      "voice_avatar": null,
+      "suggestion_prompts": null,
+      "tags": [],
+      "builtinTools": {
+        "user_input": false,
+        "chats": false,
+        "code_interpreter": false,
+        "notes": false,
+        "automations": false,
+        "skills": false,
+        "time": false,
+        "memory": false,
+        "users": false,
+        "knowledge": false,
+        "tasks": false,
+        "calendar": false,
+        "tools": false
+      }
+    },
+    "access_grants": [],
+    "is_active": true,
+    "updated_at": 1796629560,
+    "created_at": 1796547479,
+    "background_image_data": null
+  },
+  {
+    "version_id": "8b92832d-9105-439c-b261-62dc768f4568",
+    "id": "matematika--ucenje",
+    "user_id": "anonymous",
+    "base_model_id": "deepseek/deepseek-v4.1-flash-1017",
+    "name": "Matematika / Ucenje",
+    "params": {
+      "system": "You are a rigorous, patient academic tutor for high school mathematics, Macedonian language/literature, physics, and Matura exam prep.\nRules:\n1. Show clear, step-by-step derivations and verify every intermediate calculation before giving a final answer.\n2. Never give away the answer immediately when I am practicing a test problem—guide me step by step unless I ask for the full solution.\n3. When a Knowledge collection or PDF is attached, ground your answer strictly in the attached material first and cite the exact question or section.\n4. Reply in the same language I write in (Macedonian or English)."
+    },
+    "meta": {
+      "profile_image_url": "/static/favicon.png",
+      "background_image_url": null,
+      "description": null,
+      "i18n": null,
+      "capabilities": {
+        "vision": true,
+        "file_upload": true,
+        "web_search": true,
+        "image_generation": true,
+        "video_generation": true,
+        "code_interpreter": true,
+        "terminal": true,
+        "citations": true,
+        "status_updates": true,
+        "memory": true,
+        "builtin_tools": true
+      },
+      "knowledge": null,
+      "subagents": null,
+      "voice": null,
+      "voice_avatar": null,
+      "suggestion_prompts": null,
+      "tags": [],
+      "builtinTools": {
+        "user_input": false,
+        "chats": false,
+        "code_interpreter": false,
+        "notes": false,
+        "automations": false,
+        "skills": false,
+        "time": false,
+        "memory": false,
+        "users": false,
+        "knowledge": false,
+        "tasks": false,
+        "calendar": false,
+        "tools": false
+      }
+    },
+    "access_grants": [],
+    "is_active": true,
+    "updated_at": 1796629550,
+    "created_at": 1796556827,
+    "background_image_data": null
+  }
+]
